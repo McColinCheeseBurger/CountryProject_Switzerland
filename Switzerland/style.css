@@ -2,11 +2,8 @@
             text-align: center;
             font-size: larger;
             font-size: 40px;
-            text-shadow:5px ;
             color: red;
             font-weight: bold;
-            border: 3px solid red;
-            text-decoration: underline;
             font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
         }
 
@@ -23,11 +20,11 @@
             color:red;
             padding: 0 20px;
             margin: 0;
-            border-right: 5px solid black;
       }
 
       nav a:hover{ 
-            color: whitesmoke;
+            color: darkred;
+            font-weight: bolder;
             filter: invert(2px);
             filter: brightness(2px);
       }
@@ -54,8 +51,7 @@
             margin-top: 0;
             padding-top: 5px;
             font-family: "Cooper Black", "Rockwell", Georgia, serif;
-            font-size: 25px;
-            font-weight: bold;
+            font-size: 18.5px;
             color: red;
       }
 
@@ -77,6 +73,13 @@
       }
       
       body {
-        background-color: gainsboro;
+        background-color:floralwhite;
       }
 
+      hr {
+            border:none;
+            height: 5px; 
+            background-color:red;
+            width: 80%;
+            margin: 20px auto;
+      }
