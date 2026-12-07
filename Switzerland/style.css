@@ -63,7 +63,7 @@
             left: 10px;
       }
 
-       #Flag1 {
+      #Flag1 {
             display:flex;
             flex:1;
             position:absolute;
@@ -80,21 +80,21 @@
             border:none;
             height: 5px; 
             background-color:red;
-            width: 80%;
+            width: 85%;
             margin: 20px auto;
       }
 
-      .gallery {
+      .index-images {
        display: flex;
        justify-content: center;
        align-items: center;
        width: 90%;
-       margin: 25px auto;
-       gap: 30px;
+       margin: 10px auto;
+       gap: 200px;
       }
 
-      .gallery img {
-      width: 250px;
-      height: 200px;
+      .index-images img {
+      width: 300px;
+      height: 225px;
       border-radius: 5px;
       }
