@@ -6,8 +6,10 @@
             font-weight: bold;
             font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
         }
+      
 
       nav {
+            background-color: white;
             display: flex;
             text-align: center;
             justify-content: center;
@@ -43,7 +45,7 @@
             color:red
       }
 
-      p {
+      .Info {
             display:flex;
             text-align: center;
             justify-content: center;
@@ -73,7 +75,7 @@
       }
       
       body {
-        background-color:floralwhite;
+        background-color:black;
       }
 
       hr {
@@ -85,16 +87,30 @@
       }
 
       .index-images {
-       display: flex;
-       justify-content: center;
-       align-items: center;
-       width: 90%;
-       margin: 10px auto;
-       gap: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 90%;
+            margin: 10px auto;
+            gap: 200px;
       }
 
       .index-images img {
-      width: 300px;
-      height: 225px;
-      border-radius: 5px;
+            width: 300px;
+            height: 225px;
+            border-radius: 5px;
+      }
+
+      .Images {
+            display: flex;
+            flex-wrap:wrap;
+            flex-direction:column; 
+            gap: 10px;                  
+            margin: 30px auto;   
+      }
+
+      p {
+            font-weight: bold;
+            font-size: 24.5px;
+            color: red;
       }
