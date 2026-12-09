@@ -1,36 +1,72 @@
+       * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      }
+      
+      body {
+      background-color: #ffffff;
+      color: #1f2937;
+      }
+
       #banner {
+            background-color: #d52b1e;
+            color: #ffffff;
             text-align: center;
-            font-size: larger;
+            padding: 36px 20px;
+            letter-spacing: 3px;
+            font-size: 1.5rem;
             font-size: 40px;
-            color: red;
+            box-shadow: 0 4px 12px;
             font-weight: bold;
             font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
         }
       
 
       nav {
-            background-color: white;
             display: flex;
-            text-align: center;
             justify-content: center;
-            gap: 10px;               
-            font-size: 35px;
+            flex-wrap: wrap;
+            gap: 12px;
+            background-color: whitesmoke;
+            padding: 15px 20px;
+            top: 0;
             font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
       }
 
       nav a {
-            color:red;
-            padding: 0 20px;
-            margin: 0;
+            color: #1f2937;
+            text-decoration: none;
+            font-size: 35px;
+            padding: 8px 18px;
+            border-radius: 999px;
       }
 
-      nav a:hover{ 
-            color: darkred;
-            font-weight: bolder;
-            filter: invert(2px);
-            filter: brightness(2px);
+      nav a:hover {
+            text-decoration: underline;
+            background-color: #d52b1e;
+            color: #ffffff;
       }
 
+      hr {
+            display: none;
+      }
+
+      .index-images {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 24px;
+            max-width: 1050px;
+            margin: 10px auto;
+      }
+
+      .index-images img {
+            width: 310px;
+            height: 220px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px;
+      }
       h2 {
             display:flex;
             text-align: center;
@@ -72,33 +108,6 @@
             margin-right: 15px; 
             top: 25px;
             right: 10px;
-      }
-      
-      body {
-        background-color:black;
-      }
-
-      hr {
-            border:none;
-            height: 5px; 
-            background-color:red;
-            width: 85%;
-            margin: 20px auto;
-      }
-
-      .index-images {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            width: 90%;
-            margin: 10px auto;
-            gap: 200px;
-      }
-
-      .index-images img {
-            width: 300px;
-            height: 225px;
-            border-radius: 5px;
       }
 
       .Images {
