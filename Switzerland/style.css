@@ -48,10 +48,6 @@
             color: #ffffff;
       }
 
-      hr {
-            display: none;
-      }
-
       .index-images {
             display: flex;
             justify-content: center;
@@ -157,4 +153,14 @@
             font-weight: bold;
             font-size: 25px;
             color: black;
+      }
+
+      .context-info {
+            max-width: 1500px;
+            margin: 0 auto 24px;
+            padding: 8px 36px 32px;
+            background-color: #ffffff;
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 4px 15px;
+            text-align: left;
       }
