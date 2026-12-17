@@ -52,15 +52,20 @@
             justify-content: center;
             flex-wrap: wrap;
             gap: 24px;
-            max-width: 1050px;
+            max-width: 1250px;
             margin: 10px auto;
       }
 
       .index-images img {
-            width: 310px;
-            height: 220px;
+            width: 350px;
+            height: 250px;
             border-radius: 12px;
             box-shadow: 0 8px 20px;
+      }
+      
+      .index-images img:hover {
+            filter: brightness(110%);
+            filter:drop-shadow(65%);
       }
 
        h2 {
@@ -78,7 +83,7 @@
       }
 
       .Info {
-            max-width: 800px;
+            max-width: 1250px;
             margin: 0 auto 24px;
             padding: 8px 36px 32px;
             background-color: #ffffff;
